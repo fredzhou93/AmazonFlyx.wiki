@@ -1,6 +1,7 @@
 Survey Questions
 
 Commute questions
+
 •	How often do you commute?
 
 •	How far is your daily commute?
@@ -12,6 +13,7 @@ Commute questions
 •	Do you commute via bus or train?
 
 Gig questions
+
 •	Would you ever work for Uber?
 
 •	Do you have a part time job?
@@ -21,6 +23,7 @@ Gig questions
 •	Would you be interested in making money while on your normal commute without deviating from your destination?
 
 Amazon/Features
+
 •	How do you feel about riding for free?
 
 •	Do you use Amazon?
