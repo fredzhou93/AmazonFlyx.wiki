@@ -1,4 +1,4 @@
-# Survey Questions
+## Survey Questions
 
 ###### Commute questions
 - How often do you commute?
@@ -22,3 +22,13 @@
 - Are you familiar with Amazon lockers?
 - Are you located near any Wholefoods or 7/11 locations?
 - Are you satisfied with your current Maps routing?
+
+## Survey Response
+
+###### Fred Zhou
+I interviewed 3 people with the survey questions, two of them are software engineers and the other is a data analyst. Since the survey questionnaire does not follow a linear flow, I pick 5 questions for each person and react based on their previous answer. Below are the findings.
+- Commute to/from their work is part of daily life, usually, takes less than half an hour by subway.
+- Dinner is often arranged next to the workplace, many companies do offer gym; so basically from Monday to Friday, it is home-work-home.
+- They have an average yearly earning of $100,000+ and none of them do part time job except volunteer work.
+- Carry small size package in exchange of free MetroCard without deviating destination sounds attractive to them.
+- They are satisfied with the current Google maps except for the last 100 meter, Google does not offer the best routing suggestion that allows a user to find the doorway especially in a large city.
