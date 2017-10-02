@@ -41,7 +41,8 @@ Based on the survey response, we may conclude that for the high-salary office wo
 We interviewed 5 people near the subway station.  3 of them are students, we asked questions based on questionnaire above.
  
 - They all commute over 8 times a week, the one commute the most travels over 15 times a week.
-The average commute distance is 3.5 miles, and the longest commute distance for these 5 people is 6 miles.
+
+- The average commute distance is 3.5 miles, and the longest commute distance for these 5 people is 6 miles.
 
 - Most of them spend more than 30 minutes in commuting, but no one commute over 1 hour on average.
 
