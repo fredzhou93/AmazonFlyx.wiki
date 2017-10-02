@@ -33,4 +33,4 @@ I interviewed 3 people with the survey questions, two of them are software engin
 - Carry small size package in exchange of free MetroCard without deviating destination sounds attractive to them.
 - They are satisfied with the current Google maps except for the last 100 meter, Google does not offer the best routing suggestion that allows a user to find the doorway especially in a large city.
 
-Based on the survey response, we may conclude for the high-salary office workers, the Flyx program does not have a selling point other than the fun MetroCard feature. If we would like to target this specific group, more gamification could be a key factor. The main takeaway from the conversation is that Amazon's better routing system could be a game winner to attract users join the program.
+Based on the survey response, we may conclude that for the high-salary office workers, the Flyx program does not have a selling point other than the fun MetroCard feature. If we would like to target this specific group, more gamification is needed. The main takeaway from the conversation is that Amazon's better routing system could be a game winner to attract new users.
