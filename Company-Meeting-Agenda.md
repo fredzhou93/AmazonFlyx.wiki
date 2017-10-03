@@ -14,7 +14,7 @@
   - [ ] Initial questions
   - [ ] Initial findings and takeaways
   - [ ] Future plan and how could the survey benefit Amazon
-  - [ ] Ask for sponsor
+  - [ ] Ask for sponsor :shipit:
 
 - Next steps
   - [ ] Plan and objective for sprint 2
