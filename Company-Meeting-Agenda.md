@@ -17,7 +17,7 @@
   - [ ] Ask for sponsor :shipit:
 
 - Next steps
-  - [ ] Plan and objective for sprint 2
+  - [ ] Plan an objective for sprint 2
   - [ ] Project scope and timeline
 
 - Q & A
