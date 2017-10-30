@@ -9,6 +9,8 @@ Crit 1 Findings Log
 - App design- Consider some design changes to layout
 - Be creative with survey and user feedback
 
+
+
 Crit 2 Findings Log
 - Compare the cost between our idea with a general one
 - Take tax implications into account
